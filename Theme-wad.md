@@ -3,5 +3,3 @@ While exploring all the different wads, I knew that I wanted my theme to be surr
  
 
 I would like to start the player in an exploded room where ice is slowly creeping its way in, then take them through winding hallways showcasing some demon tech themed areas. Then I would like to switch between more mountainous and industrial areas till the final boss which would be outside in the snow.
-
-![](https://canvas.colum.edu/users/18115/files/2175803/preview?verifier=5njJjHFxiNwJOum2TlNazxTSrbbsL9nTHd5gxnRa)
