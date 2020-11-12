@@ -1,0 +1,1 @@
+This will hold information about the key areas in the map
