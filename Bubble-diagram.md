@@ -1,1 +1,1 @@
-This area will hold information about the bubble diagram I will make for my game.
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Bubble%20Diagram/Diagram.png)
