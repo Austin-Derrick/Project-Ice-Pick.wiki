@@ -21,7 +21,7 @@ Areas:
 
 <=> There will be a set of platforms the will lead to a long trail that the player will enter the cave from
 
-- Cave : This area will be a cavern that will have demonic / satanic like theme. This area will have human enemies guarding the cave and more undead humans and fiends further into the cave.
+- Cave : This area will be a cavern that will have demonic / satanic like theme. This area will have human enemies guarding the cave and more undead humans and vores further into the cave.
 
 <=> There will be a large door that the player will have to open, the door reveals an elevator to the mountains peak.
 
