@@ -1,0 +1,1 @@
+This will hold information about the enemies I will be using in my map.
