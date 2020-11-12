@@ -1,7 +1,7 @@
 This will hold information about the key areas in the map:
 
 Areas:
-- Experiment lab : Experiments were conducted on the player using hell energy. This caused a part of hell to be summoned into the secret base. The player will start here and attempt to escape. The room will have an opening in the wall, showing a mountainous ridge where they can see fire / hell like things. There will be some human enemies when the player starts to leave.
+- **Experiment lab** : Experiments were conducted on the player using hell energy. This caused a part of hell to be summoned into the secret base. The player will start here and attempt to escape. The room will have an opening in the wall, showing a mountainous ridge where they can see fire / hell like things. There will be some human enemies when the player starts to leave.
 
 <=> Connection is a long hallway
 
