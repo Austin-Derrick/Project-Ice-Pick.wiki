@@ -1,0 +1,1 @@
+This area will hold information about the bubble diagram I will make for my game.
