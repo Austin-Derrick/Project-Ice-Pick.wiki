@@ -3,7 +3,7 @@ This will hold information about the key areas in the map:
 Areas:
 - **Experiment lab** : Experiments were conducted on the player using hell energy. This caused a part of hell to be summoned into the secret base. The player will start here and attempt to escape. The room will have an opening in the wall, showing a mountainous ridge where they can see fire / hell like things. There will be some human enemies when the player starts to leave.
 
-<=> Connection is a long hallway
+\t<=> Connection is a long hallway
 
 - **Secretive check point** : This area was a military check point that scientists and officials would have to go through in order to get to the experimental lab. Want it to feel like they were trying to protect something or lock something away. This area will have a huge door (like a hangar door) that the player must find a key card and shoot the hinges (buttons) to open up. The player will have to open this area to get out of this area of the base. There will be human enemies around the key card and door.
 
