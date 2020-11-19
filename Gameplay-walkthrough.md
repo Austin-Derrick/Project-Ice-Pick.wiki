@@ -1,5 +1,5 @@
 **Gameplay walkthrough**
-![](![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Topdown_Screenshot.png))
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Topdown_Screenshot.png)
 
 For this map, I made the two starting areas in my map:
 
