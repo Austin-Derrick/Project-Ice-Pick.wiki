@@ -1,6 +1,5 @@
 **Top Down View**
-![](https://github.com/Austin-Derrick/Project-Ice-Pick/commit/26efce543793ebc62153745455924a7f8a029d8e)
-
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Topdown_Screenshot.png)
 For this map, I made the two starting areas in my map:
 
 In the first area, I made it so that the only encounter the player has with an enemy is isolated in a small hallway.
