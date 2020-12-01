@@ -4,4 +4,4 @@ While exploring all the different wads, I knew that I wanted my theme to be surr
 
 I would like to start the player in an exploded room where ice is slowly creeping its way in, then take them through winding hallways showcasing some demon tech themed areas. Then I would like to switch between more mountainous and industrial areas till the final boss which would be outside in the snow.
 
-![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Wad_Screenshots/ThemeWad_01.PNG)
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Wad_Screenshots/ThemeWad_01.PNG)
