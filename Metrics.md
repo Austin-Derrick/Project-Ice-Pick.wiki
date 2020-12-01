@@ -16,4 +16,21 @@
      * Width = 144 units
      * Height = 142 units
 
+***
+
+## **Rooms**
+ * Minimum Values
+     * Length = 272 units
+     * Width = 208 units
+     * Height = 128 units
+
+ * Maximum Values
+     * Length = 456 units
+     * Width = 896 units
+     * Height = 896 units
+
+***
+
+
+
 https://www.youtube.com/watch?v=VmuULxE2y6w
