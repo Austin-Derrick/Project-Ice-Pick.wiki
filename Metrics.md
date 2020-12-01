@@ -18,6 +18,13 @@
 
 ***
 
+## **Caves**
+ * Minimum Width = 112 units
+ * Average Width = 144 units
+ * Maximum Width = 176 units
+
+***
+
 ## **Rooms**
  * Minimum Values
      * Length = 272 units
