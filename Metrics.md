@@ -31,6 +31,17 @@
 
 ***
 
+## **Jumping**
+ * Avg Jump Distance = 80 units
+ * Max Jump Distance = 152 units
 
+ * Min Jump Height = 24 units
+ * Max Jump Height = 40 units
+
+***
+
+## **Elevators**
+ * Max Lift Distance - _small elevator_ = 100 units
+ * Max Lift Distance - _large elevator_ = 200 units
 
 https://www.youtube.com/watch?v=VmuULxE2y6w
