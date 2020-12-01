@@ -1,17 +1,17 @@
 # **Metrics**
  This page describes the measurements for the project. Some things like, jump distance, hall way dimensions, and more!
 ## **Hallways**
- * Minimum Values
+ * Min Values
       * Length = 96 units
       * Width = 48 units
       * Height = 72 units
 
- * Average Values
+ * Avg Values
      * Length = 80 units
      * Width = 80 units
      * Height = 256 units
 
-* Maximum Values
+* Max Values
      * Length = 512 units
      * Width = 144 units
      * Height = 142 units
@@ -19,22 +19,44 @@
 ***
 
 ## **Caves**
- * Minimum Width = 112 units
+ * Min Width = 112 units
  * Average Width = 144 units
- * Maximum Width = 176 units
+ * Max Width = 176 units
 
 ***
 
 ## **Rooms**
- * Minimum Values
+ * Min Values
      * Length = 272 units
      * Width = 208 units
      * Height = 128 units
 
- * Maximum Values
+ * Max Values
      * Length = 456 units
      * Width = 896 units
      * Height = 896 units
+
+***
+
+## **Elevators**
+ * Max Lift Distance - _small elevator_ = 100 units
+ * Max Lift Distance - _large elevator_ = 200 units
+
+***
+
+##  **Ramps and Stairs**
+ * Min Angle = 15 Degrees
+ * Max Angle = 25 Degrees
+
+ * Stair Step Height = 8 units
+***
+
+## **Cover**
+ * Max Height = 112 units
+ * Min Height = 32 units
+
+ * Max Width = 112 units
+ * Min Width = 64 units
 
 ***
 
@@ -46,10 +68,6 @@
  * Max Jump Height = 40 units
 
 ***
-
-## **Elevators**
- * Max Lift Distance - _small elevator_ = 100 units
- * Max Lift Distance - _large elevator_ = 200 units
 
 #  **Video Walkthrough**
 
