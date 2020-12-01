@@ -1,5 +1,5 @@
 # **Metrics**
-
+ This page describes the measurements for the project. Some things like, jump distance, hall way dimensions, and more!
 ## **Hallways**
  * Minimum Values
       * Length = 96 units
