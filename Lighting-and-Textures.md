@@ -1,1 +1,3 @@
-dsfsd
+For the lighting and texturing of my map, I decided to do all of the lighting and texturing after my grey box. I made a custom theme wad using the wads that I specify in the theme wad page. I wanted to first do all of the texturing for every geometry in my map, then I decided to do lighting. 
+
+I found that by having an almost "canvas" of brushes that have the textures that you want to use in a certain area can be incredibly helpful. All I did was make a few 128 x 128 brushes and put some of the common textures that I use throughout the map. This way I easily copy and past some of the textures instead of having to search for them everytime.
