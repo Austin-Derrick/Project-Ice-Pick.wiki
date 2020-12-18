@@ -92,7 +92,7 @@ The overall fun of this weeks iteration was rated as a 9/10. This was due to the
 To get the last star, I believe that I will need to adjust some of the trigger positions so that the enemy interactions are timed appropriately, in addition to fixing some faulty triggers.
 
 ### Difficulty
-https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-17-2020/6.5%20stars.png
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-17-2020/6.5%20stars.png)
 
 The criteria for the category was that a 1/10 was too easy, a 5/10 was just right, and a 10/10 was too difficult. The rating has jumped from a 4/10 to a 6.5/10. This is due to the fact that some of my triggers may have happened too early or too late. By having this inappropriate timing on my enemy interactions, the play would occasionally be flooded with enemies. 
 
