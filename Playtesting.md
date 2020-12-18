@@ -22,7 +22,7 @@ To combat this faulty design, I wired the first button to open up the shrine ins
 ### Pacing
 ![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Pacing.png)
 
-Overall, my map received a perfect score for pacing. I believe that this is due to the fact that a lot of the enemy placement is not final and that I had a good contrast between areas. If there was a large open area with lots of enemies, I would quickly give the player a small, movement constricting area with a few enemies. In addition, the rationing of health, ammo, armor, and weapons was received positively.
+Overall, my map received an almost perfect score for pacing. I believe that this is due to the fact that a lot of the enemy placement is not final and that I had a good contrast between areas. If there was a large open area with lots of enemies, I would quickly give the player a small, movement constricting area with a few enemies. In addition, the rationing of health, ammo, armor, and weapons was received positively.
 
 ### Immersion - 7/10
 
