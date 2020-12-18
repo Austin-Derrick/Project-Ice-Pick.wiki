@@ -24,10 +24,11 @@ To combat this faulty design, I wired the first button to open up the shrine ins
 
 Overall, my map received an almost perfect score for pacing. I believe that this is due to the fact that a lot of the enemy placement is not final and that I had a good contrast between areas. If there was a large open area with lots of enemies, I would quickly give the player a small, movement constricting area with a few enemies. In addition, the rationing of health, ammo, armor, and weapons was received positively.
 
-### Immersion - 7/10
+### Immersion
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Immersion.png)
 
 **Problem**
-Overall, a score of 7/10 is very good considering that I had no texturing or lighting implemented in my map. Since there were no textures applied to object, I received a lot of confusion about objects and items that I made since the lighting was flat.
+Overall, a score of 6.5/10 is very good considering that I had no texturing or lighting implemented in my map. Since there were no textures applied to object, I received a lot of confusion about objects and items that I made since the lighting was flat.
 
 **Solution**
 In the next iteration of my map I will include extensive textures to ensure there is little to no confusion about the objects presented in the map.
