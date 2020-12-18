@@ -18,4 +18,6 @@ The second interesting interaction that I am proud of is the second outside area
 
 This link will take you to a video I made on youtube going over the gameplay in this map:
 
+![](https://www.youtube.com/watch?v=6hewfeMlOQM)
+
 https://www.youtube.com/watch?v=6hewfeMlOQM
