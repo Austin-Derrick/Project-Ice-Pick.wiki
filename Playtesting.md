@@ -10,7 +10,7 @@ The version of the map that was tested was the grey box, with color coded textur
 
 After having people lay test my map, I sent them a form asking some basic questions, receiving both a rating on certain aspects of the map as well as some written feedback. The main rating categories that I asked for were:
 
-### Layout - 8/10
+### Layout - ![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
 
 **Problem:**
 While watching the play testers, I noticed that a few of my implementations of triggers, for both secrets and generic level progression, were not very intuitive. For example, in the starting area, I had the player be able to platform to a secret button. This button would open up a panel on the wall that revealed another button. Pressing this newly revealed button would cause one of the lab equipment machines to move and reveal a hidden shrine. A common confusion that I received with this implementation was that the player could not see the panel sliding from where they pressed the button. This caused the play testers to continually press the button, thinking it may not be working.
