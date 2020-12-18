@@ -85,7 +85,7 @@ In the next iteration of my map I will include extensive textures to ensure ther
 The criteria for this category was the creativity, and interest in the map. I believe a 8/10 is great considering the temporary geometry and texturing applied to the map. In future iterations I will focus on texturing and lighting to make more engaging and interesting environments
 
 ### Fun
-![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Pacing.png)
 
 Just as it sounds, the map had an overall "Fun" of 8/10. In future iterations I will implement more secrets and explorable areas since the feedback I received was some parts were too linear.
 
