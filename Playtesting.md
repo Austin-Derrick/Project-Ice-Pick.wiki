@@ -13,10 +13,10 @@ After having people lay test my map, I sent them a form asking some basic questi
 ### Layout     
 ![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
 
-* **Problem:**
+**Problem:**
 * While watching the play testers, I noticed that a few of my implementations of triggers, for both secrets and generic level progression, were not very intuitive. For example, in the starting area, I had the player be able to platform to a secret button. This button would open up a panel on the wall that revealed another button. Pressing this newly revealed button would cause one of the lab equipment machines to move and reveal a hidden shrine. A common confusion that I received with this implementation was that the player could not see the panel sliding from where they pressed the button. This caused the play testers to continually press the button, thinking it may not be working.
 
-* **Solution:**
+**Solution:**
 * To combat this faulty design, I wired the first button to open up the shrine instead of a secondary button. This created a wow moment as the player could actually see the cause and effect that the button had. Especially since the button was placed above the ground level, the player could see across the area where the lab equipment was being moved.
 
 ### Pacing
@@ -27,10 +27,10 @@ After having people lay test my map, I sent them a form asking some basic questi
 ### Immersion
 ![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Immersion.png)
 
-* **Problem**
+**Problem**
 * Overall, a score of 6.5/10 is very good considering that I had no texturing or lighting implemented in my map. Since there were no textures applied to object, I received a lot of confusion about objects and items that I made since the lighting was flat.
 
-* **Solution**
+**Solution**
 * In the next iteration of my map I will include extensive textures to ensure there is little to no confusion about the objects presented in the map.
 
 ### Engagement
