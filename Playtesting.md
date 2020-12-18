@@ -10,7 +10,7 @@ The version of the map that was tested was the grey box, with color coded textur
 
 After having people lay test my map, I sent them a form asking some basic questions, receiving both a rating on certain aspects of the map as well as some written feedback. The main rating categories that I asked for were:
 
-### Layout -     
+### Layout     
 ![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
 
 **Problem:**
