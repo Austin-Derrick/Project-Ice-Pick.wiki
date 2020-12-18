@@ -48,6 +48,10 @@ Just as it sounds, the map had an overall "Fun" of 8/10. In future iterations I 
 
 The criteria for the category was that a 1/10 was too easy, a 5/10 was just right, and a 10/10 was too difficult. So I believe that a score  of 4/10 gives me more wiggle room to implement more enemies and obstacles for the player to overcome.
 
+
+***
+
+
 ## 12/17/2020 - Gameplay + texturing / lighting
 
 During this round of playtests I received the same feedback as the previous playtest but with the addition of feedback on texturing and lighting.
@@ -85,7 +89,7 @@ This week I received a 9.5/10 stars for the engagement of my map. Much like imme
 To get a perfect score, I will need to go in, touch up some of the textures, in addition to fixing one or two faulty triggers that I have left.
 
 ### Fun
-![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Pacing.png)
 
 The overall fun of this weeks iteration was rated as a 9/10. This was due to the new visual stimulus from both the textures and lighting. The play testers commented on that having the new visually stimulating environments, the map was not only enjoyable to play but also to look at. 
 
