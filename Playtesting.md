@@ -44,7 +44,7 @@ The criteria for this category was the creativity, and interest in the map. I be
 Just as it sounds, the map had an overall "Fun" of 8/10. In future iterations I will implement more secrets and explorable areas since the feedback I received was some parts were too linear.
 
 ### Difficulty
-https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Fun.png
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Fun.png)
 
 The criteria for the category was that a 1/10 was too easy, a 5/10 was just right, and a 10/10 was too difficult. So I believe that a score  of 4/10 gives me more wiggle room to implement more enemies and obstacles for the player to overcome.
 
