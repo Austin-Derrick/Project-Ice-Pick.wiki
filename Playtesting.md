@@ -19,7 +19,8 @@ While watching the play testers, I noticed that a few of my implementations of t
 **Solution: **
 To combat this faulty design, I wired the first button to open up the shrine instead of a secondary button. This created a wow moment as the player could actually see the cause and effect that the button had. Especially since the button was placed above the ground level, the player could see across the area where the lab equipment was being moved.
 
-### Pacing - 10/10
+### Pacing
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Pacing.png)
 
 Overall, my map received a perfect score for pacing. I believe that this is due to the fact that a lot of the enemy placement is not final and that I had a good contrast between areas. If there was a large open area with lots of enemies, I would quickly give the player a small, movement constricting area with a few enemies. In addition, the rationing of health, ammo, armor, and weapons was received positively.
 
