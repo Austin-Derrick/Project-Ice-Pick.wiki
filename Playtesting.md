@@ -33,15 +33,18 @@ Overall, a score of 6.5/10 is very good considering that I had no texturing or l
 **Solution**
 In the next iteration of my map I will include extensive textures to ensure there is little to no confusion about the objects presented in the map.
 
-### Engagement - 8/10
+### Engagement
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
 
 The criteria for this category was the creativity, and interest in the map. I believe a 8/10 is great considering the temporary geometry and texturing applied to the map. In future iterations I will focus on texturing and lighting to make more engaging and interesting environments
 
-### Fun - 8/10
+### Fun
+![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Layout.png)
 
 Just as it sounds, the map had an overall "Fun" of 8/10. In future iterations I will implement more secrets and explorable areas since the feedback I received was some parts were too linear.
 
-### Difficulty - 4/10
+### Difficulty
+https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Playtesting/12-10-2020/Fun.png
 
 The criteria for the category was that a 1/10 was too easy, a 5/10 was just right, and a 10/10 was too difficult. So I believe that a score  of 4/10 gives me more wiggle room to implement more enemies and obstacles for the player to overcome.
 
