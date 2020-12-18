@@ -13,3 +13,9 @@ The first interesting interaction that I stage is after the first few interactio
 The second interesting interaction that I am proud of is the second outside area where I take the player outside of the man made buildings and put them into the more mountainous area. The geometry for the mountain is not finished but I enjoyed the view as well as having more wizard enemies in this wide, open area.
 
 ![](https://github.com/Austin-Derrick/Project-Ice-Pick/blob/main/Images%20and%20Videos/Gameplay%20screen%20shots/Gameplay_03.png)
+
+## Video Walkthrough
+
+This link will take you to a video I made on youtube going over the gameplay in this map:
+
+https://www.youtube.com/watch?v=6hewfeMlOQM
